@@ -1,0 +1,51 @@
+#############################################################################################################
+###  StepSyn 2.0. This file defines and initializes basic control parameters. They decide whether the
+###  main simulation file, stepsyn.R, is run  directly or is called by a specialized caller (e.g.,
+###  acaller01.R, acaller02.R, etc). They also decide how other R files for plotting are called.
+###  This file is called from stepsyn.R or from specialized callers of it (e.g., acaller02.R, etc).
+###  This file is a runnable R main script. It can be run from within RStudio or from the command line.
+#############################################################################################################
+#
+#   Copyright (C) 2026 by João Dinis Sousa
+#
+#   Author: João Dinis Sousa
+#   Contact: joao.sousa@kuleuven.be, j.d.sousa@sapo.pt, +351 919950643
+#
+#   The author is indebted to Professor Viktor Müller for having written a simulator that was the precursor
+#   of the present one, and to Professor Pieter Libin for having contributed with the mathematical calculations
+#   necessary to calibrate crucial parameters used in it. The author is further indebted to both of them and
+#   to Professor Anne-Mieke Vandamme for critical contributions to the algorithms used in the simulator and
+#   to the joint articles that describe it. The author gratefully acknowledges the contribution of Professor
+#   Anne Buvé for having shared unpublished behavioural tables used in StepSyn 2.0.
+#
+#   This file is part of StepSyn 2.0. StepSyn 2.0 is free software: you can redistribute it and/or modify it
+#   under the terms of the GNU General Public License as published by the Free Software Foundation, either
+#   version 3 of the License, or (at your option) any later version.
+#
+#   This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+#   implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
+#   for more details.
+#
+#   You should have received a copy of the GNU General Public License along with this program. If not, see
+#   https://www.gnu.org/licenses/.
+#
+#   SPDX-Licence-Identifier: GPL-3.0-or-later
+#
+#-------------------------------------------------------------------------------------------------- width 112 ok
+#-------10--------20--------30--------40--------50--------60--------70--------80--------90-------100-------110--
+
+
+# This parameter must have its value set always here and should not be overwritten inside a caller. It decides
+# whether stepsyn.R will be called from another R file; if a caller is being run, this parameter must be set to
+# TRUE here, because otherwise stepsyn.R will call areadspar.R again, after the call made in the caller, and
+# this would overwrite parameters that were set in the body of the caller.
+call.stepsyn.r.from.file <- F            
+
+# These parameters should have their values set here if the above parameter =FALSE; but, if the above parameter
+# =TRUE, they can be overwritten in a caller.
+call.aplotprev.r.from.stepsyn <- T       # Decides whether aplotprev1/2.R are called at the end of stepsyn.R
+call.aplotbox.r.from.stepsyn <- T        # Decides whether aplotbox.R is called at the end of stepsyn.R call
+call.aplotboxh.r.from.stepsyn <- T       # Decides whether aplotboxh.R is called at the end of stepsyn.R call
+call.aplothistogr.r.from.stepsyn <- T    # Decides whether aplothistogr.R is called at the end of stepsyn.R call
+call.aplotregr.r.from.stepsyn <- T       # Decides whether aplotregr.R is called at the end of stepsyn.R call
+
