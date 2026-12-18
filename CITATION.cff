@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "StepSyn 2.0: Simulator of Sexually Transmitted Infections with Epidemiological Synergies"
+type: software
+authors:
+  - family-names: "Sousa"
+    given-names: "Joao Dinis de"
+    affiliation: "Katholieke Universiteit Leuven"
+    orcid: "https://orcid.org/0000-0002-7604-3109"
+version: "2.0"
+date-released: 2026-12-17
+license: GPL-3.0-or-later
+doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/jdsousa/stepsyn20"
+repository-artifact: "https://zenodo.org/records/XXXXXXX"
+abstract: "StepSyn - Sexually Transmitted Infections Simulator with Epidemiological Synergies - version 2.0
+  is a simulator written in R, intended to simulate epidemics of sexually transmitted infections (STI), while
+  exploring the epidemiological synergies between the several pathogens. The population is divided in males and
+  females, who can have marital/long term or short term sexual links/relationships. The tendency to form short
+  term links varies between individuals following a power law distribution. Commercial sex Workers (CSW) and
+  men Who have sex with men (MSM), including bisexual links, are also modelled.
+  The STIs currently implemented are HIV (with independent modelling of HIV-1 and HIV-2), Herpes Simplex Virus
+  Type 2 (HSV-2), Syphilis, Chancroid, Gonorrhoea and Chlamydia. All these STIs are modelled with explicit
+  representation of their stages and substages. Relapses, recurrences and their underlying symptoms, such as
+  genital or anal ulcers or discharge, are explicitly represented. The simulator models the synergistic effects
+  between STIs, namely the co-factor effects of genital ulcers and discharge on HIV transmission probability on
+  a per-sexual act basis, and the effects of HIV infection on length and frequency of ulcers. Male circumcision
+  and condom use are also taken into account. Treatment of all STIs, including Anti-Retroviral Therapy (ART)
+  of HIV is included."
+keywords:
+  - epidemiology
+  - sexually transmitted infections
+  - sexually transmitted diseases
+  - simulation
+  - R
+  - individual based model
+  - HIV
+  - HSV-2
+  - syphilis
+  - chancroid
+  - gonorrhoea
+  - gonorrhea
+  - chlamydia
+  - male circumcision
+  - power law
+
+  
