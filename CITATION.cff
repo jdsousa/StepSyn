@@ -11,7 +11,7 @@ version: "2.0"
 date-released: 2026-12-17
 license: GPL-3.0-or-later
 doi: "10.5281/zenodo.XXXXXXX"
-repository-code: "https://github.com/jdsousa/stepsyn20"
+repository-code: "https://github.com/jdsousa/StepSyn"
 repository-artifact: "https://zenodo.org/records/XXXXXXX"
 abstract: "StepSyn - Sexually Transmitted Infections Simulator with Epidemiological Synergies - version 2.0
   is a simulator written in R, intended to simulate epidemics of sexually transmitted infections (STI), while
@@ -29,6 +29,8 @@ abstract: "StepSyn - Sexually Transmitted Infections Simulator with Epidemiologi
   of HIV is included."
 keywords:
   - epidemiology
+  - sexual network
+  - power law
   - sexually transmitted infections
   - sexually transmitted diseases
   - simulation
@@ -42,6 +44,5 @@ keywords:
   - gonorrhea
   - chlamydia
   - male circumcision
-  - power law
 
   
